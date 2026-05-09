@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuizArena — Leaderboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Background layers -->
+  <div class="bg-mesh"></div>
+  <div class="bg-grid"></div>
+  <div class="scanline"></div>
+
+  <div class="wrap">
+
+    <!-- Screen-reader summary -->
+    <h2 class="sr-only">QuizArena Leaderboard — Top DSA Champions ranked by quiz score</h2>
+
+    <!-- Header -->
+    <div class="lb-header">
+      <div class="lb-tag">✦ Hall of Fame</div>
+      <div class="lb-title">LEADERBOARD</div>
+      <div class="lb-sub">Scores earned from quiz battles · Updated live</div>
+    </div>
+
+    <!-- Summary cards -->
+    <div class="sum-cards">
+      <div class="sum-card">
+        <div class="sum-val cyan" id="sTop">—</div>
+        <div class="sum-lbl">Top Score</div>
+      </div>
+      <div class="sum-card">
+        <div class="sum-val pink" id="sAvg">—</div>
+        <div class="sum-lbl">Avg Score</div>
+      </div>
+      <div class="sum-card">
+        <div class="sum-val yellow" id="sAcc">—</div>
+        <div class="sum-lbl">Best Accuracy</div>
+      </div>
+      <div class="sum-card">
+        <div class="sum-val green" id="sYou">#247</div>
+        <div class="sum-lbl">Your Rank</div>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab active" data-tab="weekly">⚡ Weekly</button>
+      <button class="tab" data-tab="monthly">🗓 Monthly</button>
+      <button class="tab" data-tab="alltime">🏆 All Time</button>
+      <button class="tab" data-tab="friends">👥 Friends</button>
+    </div>
+
+    <!-- Search -->
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="searchInput" placeholder="Search player..." />
+    </div>
+
+    <!-- Podium -->
+    <div class="podium" id="podium"></div>
+
+    <!-- Table -->
+    <div class="lb-table">
+      <div class="lb-thead">
+        <span>Rank</span>
+        <span>Player</span>
+        <span>Quiz Score</span>
+        <span>Accuracy</span>
+        <span>Streak</span>
+      </div>
+      <div id="tbody"></div>
+    </div>
+
+    <div class="you-hint" id="youHint">— Your position highlighted in cyan —</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

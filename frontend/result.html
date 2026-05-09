@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Result</title>
+</head>
+
+<body style="text-align:center; margin-top:100px;">
+
+<h1>Game Over 🎮</h1>
+
+<h2>Your Score: <span id="score"></span></h2>
+<p id="msg"></p>
+
+<script>
+
+const score = localStorage.getItem("score");
+
+document.getElementById("score").innerText = score;
+
+let msg = "";
+
+if (score >= 20) msg = "🔥 DSA Master!";
+else if (score >= 10) msg = "💪 Good Job!";
+else msg = "📚 Practice more!";
+
+document.getElementById("msg").innerText = msg;
+
+</script>
+
+</body>
+</html>
